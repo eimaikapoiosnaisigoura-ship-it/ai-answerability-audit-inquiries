@@ -1,0 +1,85 @@
+name: AI Answerability Audit scope check
+description: Check whether one public English- or Greek-language page fits the fixed audit scope.
+title: "Scope check: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## This issue is public
+
+        Do not include names, email addresses, phone numbers, credentials, analytics, private URLs, confidential information, or attachments. Public issues may remain visible or archived; deletion is not promised.
+
+        This inquiry is a scope check, not an order or binding commitment. If the URL qualifies, the seller will confirm scope and direct you to the approved marketplace or payment provider. Payment details and report delivery stay off this issue.
+
+  - type: input
+    id: public_url
+    attributes:
+      label: Public page URL
+      description: One public HTML page that requires no login. Do not submit a private, preview, or credential-bearing URL.
+      placeholder: https://example.com/page
+    validations:
+      required: true
+
+  - type: dropdown
+    id: page_language
+    attributes:
+      label: Declared page language
+      description: The page must declare one of these languages in its HTML.
+      options:
+        - English
+        - Greek
+    validations:
+      required: true
+
+  - type: input
+    id: intended_audience
+    attributes:
+      label: Intended audience
+      description: Use a generic role or market, not a person's name or contact details.
+      placeholder: Independent retailers evaluating inventory software
+    validations:
+      required: true
+
+  - type: textarea
+    id: question_1
+    attributes:
+      label: Audience question 1
+      description: A non-confidential question the public page should answer.
+      placeholder: What does the service include?
+    validations:
+      required: true
+
+  - type: textarea
+    id: question_2
+    attributes:
+      label: Audience question 2 (optional)
+      description: Leave blank if you only need one question reviewed.
+    validations:
+      required: false
+
+  - type: textarea
+    id: question_3
+    attributes:
+      label: Audience question 3 (optional)
+      description: Leave blank if you only need one or two questions reviewed.
+    validations:
+      required: false
+
+  - type: input
+    id: desired_delivery
+    attributes:
+      label: Desired delivery date (optional)
+      description: Use YYYY-MM-DD. The 24-hour clock starts only after the URL, questions, scope, and payment are complete and confirmed.
+      placeholder: YYYY-MM-DD
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: public_safety
+    attributes:
+      label: Public disclosure confirmation
+      options:
+        - label: I confirm that the URL, audience description, and questions are safe to disclose publicly and contain no personal, private, credential, analytics, or confidential data.
+          required: true
+        - label: I understand that this issue is a non-binding scope check, not an order, and that a public issue may remain visible or archived.
+          required: true
