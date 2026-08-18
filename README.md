@@ -18,10 +18,8 @@ public English- or Greek-language webpage.
 Buy directly through the published Contra service:
 [AI Answerability Audit for One Public Page — US$69](https://contra.com/s/eORAoL3c-ai-answerability-audit-for-one-public-page).
 
-Inspect the completed, explicitly AI-assisted self-audit before ordering:
-[two-page PDF](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site/sample/ai-answerability-self-audit-demo.pdf),
-[Markdown](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site/sample/audit-report.md), or
-[JSON](https://verified-profit-command-center.eimaikapoiosnaisigou.chatgpt.site/sample/audit-report.json).
+Inspect the completed, explicitly AI-assisted self-audit before requesting the
+service through the public [Contra proof project](https://contra.com/p/Or7XYgLE-ai-answerability-audit-self-audit-demo).
 The 77/100 demonstration audits the seller's own public page; it is not client
 work, a testimonial, or evidence of marketplace sales.
 
